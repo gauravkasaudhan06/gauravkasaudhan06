@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-28 21:18:59 IST",
+  "last_updated": "2026-12-29 07:03:14 IST",
   "all": {
-    "solved": 363,
-    "easy": 231,
-    "medium": 127,
-    "hard": 5,
+    "solved": 497,
+    "easy": 342,
+    "medium": 149,
+    "hard": 6,
     "current_streak": 0,
     "longest_streak": 64,
     "active_dates": [
@@ -218,10 +218,10 @@
     "longest_streak": 12
   },
   "gfg": {
-    "solved": 0,
-    "easy": 0,
-    "medium": 0,
-    "hard": 0,
+    "solved": 134,
+    "easy": 111,
+    "medium": 22,
+    "hard": 1,
     "current_streak": 0,
     "longest_streak": 0,
     "active_dates": [],
